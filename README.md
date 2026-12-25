@@ -30,8 +30,8 @@ This is a solution to the [Profile card component challenge on Frontend Mentor](
 ![Completed profile card component](./screenshot.png)
 
 ### Links
-- Solution URL: [Add solution URL here](https://github.com/emkuma/profile-card-component)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [View source code](https://github.com/emkuma/profile-card-component)
+- Live Site URL: [View live website](https://emkuma.github.io/profile-card-component/)
 
 ## My process
 
